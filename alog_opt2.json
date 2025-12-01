@@ -1,0 +1,383 @@
+{
+    "storyID": {
+        "color": {
+            "ambiguous": true,
+            "clarificationOptions": [
+                [
+                    "Book",
+                    "@@start"
+                ],
+                [
+                    "box",
+                    "@@start"
+                ]
+            ],
+            "user": {
+                "Book": {
+                    "ambiguous": true,
+                    "currentPath": [
+                        [
+                            "Book",
+                            "##&first"
+                        ]
+                    ],
+                    "clarificationOptions": [
+                        [
+                            "101",
+                            "pages"
+                        ],
+                        [
+                            "501",
+                            "pages"
+                        ]
+                    ],
+                    "user": {
+                        "101": {
+                            "ambiguous": false,
+                            "currentPath": [
+                                [
+                                    "Book",
+                                    "##&first"
+                                ],
+                                [
+                                    "101",
+                                    "pages"
+                                ]
+                            ],
+                            "FinalAnswer": [
+                                [
+                                    "yellow",
+                                    "color"
+                                ]
+                            ]
+                        },
+                        "501": {
+                            "ambiguous": true,
+                            "currentPath": [
+                                [
+                                    "Book",
+                                    "##&first"
+                                ],
+                                [
+                                    "501",
+                                    "pages"
+                                ]
+                            ],
+                            "clarificationOptions": [
+                                [
+                                    "adventure",
+                                    "topic"
+                                ],
+                                [
+                                    "sports",
+                                    "topic"
+                                ]
+                            ],
+                            "user": {
+                                "adventure": {
+                                    "ambiguous": true,
+                                    "currentPath": [
+                                        [
+                                            "Book",
+                                            "##&first"
+                                        ],
+                                        [
+                                            "501",
+                                            "pages"
+                                        ],
+                                        [
+                                            "adventure",
+                                            "topic"
+                                        ]
+                                    ],
+                                    "clarificationOptions": [
+                                        [
+                                            "kdbb",
+                                            "genre"
+                                        ],
+                                        [
+                                            "ghjhjh",
+                                            "genre"
+                                        ]
+                                    ],
+                                    "user": {
+                                        "kdbb": {
+                                            "ambiguous": false,
+                                            "currentPath": [
+                                                [
+                                                    "Book",
+                                                    "##&first"
+                                                ],
+                                                [
+                                                    "501",
+                                                    "pages"
+                                                ],
+                                                [
+                                                    "adventure",
+                                                    "topic"
+                                                ],
+                                                [
+                                                    "kdbb",
+                                                    "genre"
+                                                ]
+                                            ],
+                                            "FinalAnswer": [
+                                                [
+                                                    "red",
+                                                    "color"
+                                                ]
+                                            ]
+                                        },
+                                        "ghjhjh": {
+                                            "ambiguous": false,
+                                            "currentPath": [
+                                                [
+                                                    "Book",
+                                                    "##&first"
+                                                ],
+                                                [
+                                                    "501",
+                                                    "pages"
+                                                ],
+                                                [
+                                                    "adventure",
+                                                    "topic"
+                                                ],
+                                                [
+                                                    "ghjhjh",
+                                                    "genre"
+                                                ]
+                                            ],
+                                            "FinalAnswer": [
+                                                [
+                                                    "black",
+                                                    "color"
+                                                ],
+                                                [
+                                                    "green",
+                                                    "color"
+                                                ]
+                                            ]
+                                        }
+                                    }
+                                },
+                                "sports": {
+                                    "ambiguous": true,
+                                    "currentPath": [
+                                        [
+                                            "Book",
+                                            "##&first"
+                                        ],
+                                        [
+                                            "501",
+                                            "pages"
+                                        ],
+                                        [
+                                            "sports",
+                                            "topic"
+                                        ]
+                                    ],
+                                    "clarificationOptions": [
+                                        [
+                                            "qeqeq",
+                                            "genre"
+                                        ],
+                                        [
+                                            "fgbb",
+                                            "genre"
+                                        ],
+                                        [
+                                            "sports",
+                                            "color"
+                                        ]
+                                    ],
+                                    "user": {
+                                        "qeqeq": {
+                                            "ambiguous": false,
+                                            "currentPath": [
+                                                [
+                                                    "Book",
+                                                    "##&first"
+                                                ],
+                                                [
+                                                    "501",
+                                                    "pages"
+                                                ],
+                                                [
+                                                    "sports",
+                                                    "topic"
+                                                ],
+                                                [
+                                                    "qeqeq",
+                                                    "genre"
+                                                ]
+                                            ],
+                                            "FinalAnswer": [
+                                                [
+                                                    "blue",
+                                                    "color"
+                                                ],
+                                                [
+                                                    "white",
+                                                    "color"
+                                                ]
+                                            ]
+                                        },
+                                        "fgbb": {
+                                            "ambiguous": false,
+                                            "currentPath": [
+                                                [
+                                                    "Book",
+                                                    "##&first"
+                                                ],
+                                                [
+                                                    "501",
+                                                    "pages"
+                                                ],
+                                                [
+                                                    "sports",
+                                                    "topic"
+                                                ],
+                                                [
+                                                    "fgbb",
+                                                    "genre"
+                                                ]
+                                            ],
+                                            "FinalAnswer": [
+                                                [
+                                                    "orange",
+                                                    "color"
+                                                ]
+                                            ]
+                                        },
+                                        "sports": {
+                                            "ambiguous": false,
+                                            "currentPath": [
+                                                [
+                                                    "Book",
+                                                    "##&first"
+                                                ],
+                                                [
+                                                    "501",
+                                                    "pages"
+                                                ],
+                                                [
+                                                    "sports",
+                                                    "topic"
+                                                ]
+                                            ],
+                                            "FinalAnswer": [
+                                                [
+                                                    "grey",
+                                                    "color"
+                                                ]
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "box": {
+                    "ambiguous": false,
+                    "currentPath": [
+                        [
+                            "box",
+                            "##&first"
+                        ],
+                        [
+                            "page",
+                            "contains"
+                        ]
+                    ],
+                    "FinalAnswer": [
+                        [
+                            "yellow",
+                            "color"
+                        ]
+                    ]
+                }
+            }
+        },
+        "genre": {
+            "ambiguous": true,
+            "currentPath": [
+                [
+                    "Book",
+                    "##&first"
+                ],
+                [
+                    "501",
+                    "pages"
+                ]
+            ],
+            "clarificationOptions": [
+                [
+                    "adventure",
+                    "topic"
+                ],
+                [
+                    "sports",
+                    "topic"
+                ]
+            ],
+            "user": {
+                "adventure": {
+                    "ambiguous": false,
+                    "currentPath": [
+                        [
+                            "Book",
+                            "##&first"
+                        ],
+                        [
+                            "501",
+                            "pages"
+                        ],
+                        [
+                            "adventure",
+                            "topic"
+                        ]
+                    ],
+                    "FinalAnswer": [
+                        [
+                            "kdbb",
+                            "genre"
+                        ],
+                        [
+                            "ghjhjh",
+                            "genre"
+                        ]
+                    ]
+                },
+                "sports": {
+                    "ambiguous": false,
+                    "currentPath": [
+                        [
+                            "Book",
+                            "##&first"
+                        ],
+                        [
+                            "501",
+                            "pages"
+                        ],
+                        [
+                            "sports",
+                            "topic"
+                        ]
+                    ],
+                    "FinalAnswer": [
+                        [
+                            "qeqeq",
+                            "genre"
+                        ],
+                        [
+                            "fgbb",
+                            "genre"
+                        ]
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "Book":[["101","pages"],["501","pages"]],
+    "101":[["yellow","color"]],
+    "501":[["adventure","topic"],["sports","topic"]],
+    "adventure":[["kdbb","genre"],["ghjhjh","genre"]],
+    "kdbb":[["red","color"]],
+    "ghjhjh":[["black","color"],["green","color"]],
+    "sports":[["qeqeq","genre"],["fgbb","genre"],["grey","color"]],
+    "fgbb":[["orange","color"]],
+    "qeqeq":[["blue","color"],["white","color"]],
+    "white":[["qeqeq","isthe"]],
+
+    "box":[["page","contains"],["pen","contains"],["pencil","contains"],["eraser","contains"]],
+    "page":[["yellow","color"]]
+}

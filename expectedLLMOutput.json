@@ -1,0 +1,93 @@
+{
+    "storyID": {
+        "color": {
+            "ambiguous": true,
+            "clarificationOptions": [
+                "book",
+                "box"
+            ],
+            "user": {
+                "box": {
+                    "ambiguous": false,
+                    "FinalAnswer": [
+                        "yellow page"
+                    ]
+                },
+                "book": {
+                    "answer": "book",
+                    "ambiguous": true,
+                    "clarificationOptions": [
+                        "101 pages book",
+                        "501 pages book"
+                    ],
+                    "user": {
+                        "101 pages book": {
+                            "ambiguous": false,
+                            "FinalAnswer": [
+                                "yellow"
+                            ]
+                        },
+                        "501 pages book": {
+                            "ambiguous": true,
+                            "clarificationOptions": [
+                                "sports Topic",
+                                "adventure topic"
+                            ],
+                            "user": {
+                                "sports Topic": {
+                                    "ambiguous": true,
+                                    "clarificationOptions": [
+                                        "fgbb genre",
+                                        "qeqeq genre"
+                                    ],
+                                    "user": {
+                                        "qeqeq genre": {
+                                            "answer": "qeqeq genre",
+                                            "ambiguous": false,
+                                            "FinalAnswer": [
+                                                "blue",
+                                                "white",
+                                                "yellow"
+                                            ]
+                                        },
+                                        "fgbb genre": {
+                                            "answer": "fgbb",
+                                            "ambiguous": false,
+                                            "FinalAnswer": [
+                                                "orange",
+                                                "grey"
+                                            ]
+                                        }
+                                    }
+                                },
+                                "adventure topic": {
+                                    "ambiguous": true,
+                                    "clarificationOptions": [
+                                        "kdbb genre",
+                                        "ghjhjh genre"
+                                    ],
+                                    "user": {
+                                        "kdbb genre": {
+                                            "ambiguous": false,
+                                            "FinalAnswer": [
+                                                "blue",
+                                                "white",
+                                                "yellow",
+                                                "orange"
+                                            ]
+                                        },
+                                        "ghjhjh genre": {
+                                            "ambiguous": true,
+                                            "clarificationOptions": [],
+                                            "user": {}
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
